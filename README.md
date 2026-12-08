@@ -1,10 +1,15 @@
-# flutter_application_1
+# Mobile APP Namastee
 
-A new Flutter project.
+Aplikasi mobile panduan yoga interaktif yang membantu pengguna mengakses informasi dan panduan olahraga secara mandiri. Aplikasi menyediakan informasi mengenai gerakan yoga serta panduan yang dapat digunakan pengguna untuk mendukung aktivitas olahraga dengan lebih mudah dan terarah.
 
-## Getting Started
+## Fitur Utama
+- Pose yoga yang dibagai setiap level
+- Setiap gerakan yoga terdapat musik
+- Setiap gerakan yoga terdapat timer
 
-This project is a starting point for a Flutter application.
+## Tech Stack & Backend
+- **Framework:** Flutter (Dart)
+- **Backend & Database:** Firebase (Authentication & Firestore)
 
 A few resources to get you started if this is your first Flutter project:
 
